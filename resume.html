@@ -3,35 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css"
-    <title>HOme|Resume</title>
+    <meta name="description" content="Resume of Muhammadrafi Saidzoda: education, projects, volunteer work, and skills.">
+    <link rel="stylesheet" href="styles.css">
+    <title>Resume | Muhammadrafi Saidzoda</title>
 </head>
 <body>
     <header>
-        <h1> Resume</h1>
+        <div class="brand">
+            <h1>Resume</h1>
+            <p class="tagline">Education, projects, and skills</p>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html" aria-current="page">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </header>
-  <nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">about</a></li>
-        <li><a href="projects.html">projects</a></li>
-        <li><a href="resume.html">resume</a></li>
-    </ul>
-  </nav>
-  <main>
-    <section>
-        <h2>Education</h2>
-    </section>
-    <section><h2>Experience</h2></section>
-    <section>
-        <h2>Technical Skills</h2>
-    </section>
-    <section>
-        <h2>Design Concepts</h2>
-    </section>
-  </main>
-  <footer>
-     <p>Build by Muhammadrafi Saidzoda</p>
-  </footer>
+
+    <main class="two-column">
+        <div class="main-column">
+            <p><a class="button" href="Muhammadrafi_Saidzoda_Resume.pdf" download>Download my resume (PDF)</a></p>
+
+            <section>
+                <h2>Summary</h2>
+                <p>Graphic Information Technology student at ASU focused on front-end web development and digital design. I build responsive, accessible websites with HTML and CSS and create posters, photo composites, and illustrations in Adobe Photoshop, Illustrator, and InDesign.</p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <h3>Arizona State University, Mesa, AZ</h3>
+                <p class="meta">Bachelor of Science in Graphic Information Technology · Expected December 2029</p>
+                <p>President's Scholarship (Durakhshandagon Program)</p>
+                <p>Relevant coursework: GIT 215 Web Design, GIT 230 Photoshop &amp; Illustrator, GIT 135 Design Principles, GIT 210 Ideation &amp; Creativity, CIS 105 Computer Applications, ENG 107 First-Year Composition</p>
+            </section>
+
+            <section>
+                <h2>Projects</h2>
+                <h3>Personal Portfolio Website</h3>
+                <p class="meta">GIT 215 · HTML, CSS, GitHub Pages</p>
+                <p>A multi-page, mobile-first portfolio with semantic HTML, Flexbox navigation, CSS Grid layouts, and media queries, managed with Git and GitHub Desktop.</p>
+
+                <h3>Indie Film Collective &amp; Explore Space Websites</h3>
+                <p class="meta">GIT 215 · HTML, CSS</p>
+                <p>A four-page community website and a solar-system info site with consistent navigation, card layouts, and responsive design.</p>
+
+                <h3>TezBlock Promotional Poster</h3>
+                <p class="meta">GIT 230 · Photoshop</p>
+                <p>A poster for a real screen-time app, combining app screenshots, a phone mockup, the mascot, brand colors, and a QR code call to action.</p>
+
+                <h3>7-Day Sleep Pattern Infographic</h3>
+                <p class="meta">GIT 135 · Illustrator</p>
+                <p>A radial data-visualization poster built from a week of my own sleep, energy, and phone-use data.</p>
+            </section>
+
+            <section>
+                <h2>Volunteer &amp; Leadership</h2>
+                <h3>Youth Center Volunteer, Tajikistan</h3>
+                <p>Supported visits to elderly people, people with disabilities, and orphaned children.</p>
+                <h3>UNICEF-Sponsored Forum Presenter, Tajikistan</h3>
+                <p>Presented a project on the harmful effects of smoking to a youth audience.</p>
+            </section>
+        </div>
+
+        <aside class="side-column">
+            <section class="panel">
+                <h2>Skills</h2>
+                <h3>Web</h3>
+                <p>HTML5, CSS3 (Flexbox, Grid, media queries), accessibility basics, Git &amp; GitHub</p>
+                <h3>Design</h3>
+                <p>Adobe Photoshop, Illustrator, InDesign; layout, typography, photo compositing</p>
+                <h3>Tools</h3>
+                <p>VS Code, GitHub Desktop, GitHub Pages, Microsoft Excel</p>
+            </section>
+
+            <section class="panel">
+                <h2>Languages</h2>
+                <ul>
+                    <li>Tajik (native)</li>
+                    <li>Russian</li>
+                    <li>English</li>
+                    <li>Turkish (basic)</li>
+                </ul>
+            </section>
+
+            <section class="panel">
+                <h2>Achievements</h2>
+                <p>Candidate for Master of the Republic of Tajikistan in freestyle wrestling.</p>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammadrafi Saidzoda · Built with HTML &amp; CSS for GIT 215</p>
+        <p class="ai-statement"><strong>AI Use Statement:</strong>  Portions of the written content for this website were generated with the assistance of ChatGPT and were reviewed and edited by the student. All HTML, CSS, and JavaScript were written by the student.</p>
+    </footer>
 </body>
 </html>

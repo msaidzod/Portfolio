@@ -3,26 +3,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Muhammadrafi Saidzoda, Graphic Information Technology student at Arizona State University.">
     <link rel="stylesheet" href="styles.css">
-    <title>Home | My First Portfolio</title>
+    <title>Home | Muhammadrafi Saidzoda</title>
 </head>
 <body>
-  <header>
-    <h1> My First Portfolio</h1>
-  </header>
-  <nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">about</a></li>
-        <li><a href="projects.html">projects</a></li>
-        <li><a href="resume.html">resume</a></li>
-    </ul>
-  </nav>
-  <main>
+    <header>
+        <div class="brand">
+            <h1>Muhammadrafi Saidzoda</h1>
+            <p class="tagline">Graphic Information Technology Student · Web &amp; Digital Design</p>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  </main>
-  <footer>
-    <p>Build by Muhammadrafi Saidzoda</p>
-  </footer>  
+    <main>
+        <section class="intro">
+            <h2>Hi, I'm Rafi</h2>
+            <p>I'm a Graphic Information Technology student at Arizona State University in Mesa, Arizona. I design and build websites with HTML and CSS, and I create posters, photo composites, and illustrations in Adobe Photoshop, Illustrator, and InDesign. I'm working toward designing websites and brand identities for small businesses.</p>
+            <p><a class="button" href="projects.html">Browse my projects</a></p>
+        </section>
+
+        <section>
+            <h2>What I Do</h2>
+            <ul class="skill-grid">
+                <li>
+                    <h3>Web Design</h3>
+                    <p>Responsive, accessible websites built with HTML and CSS.</p>
+                </li>
+                <li>
+                    <h3>Graphic Design</h3>
+                    <p>Posters, infographics, and layouts in Adobe Creative Cloud.</p>
+                </li>
+                <li>
+                    <h3>Photo Editing</h3>
+                    <p>Compositing, selections, and text effects in Photoshop.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Featured Work</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="images/tezblock-poster.jpg" alt="TezBlock poster with the headline More life, less autopilot, a phone showing focus stats, and a woodpecker mascot reading a book in a mountain forest">
+                    <h3>TezBlock App Poster</h3>
+                    <p>A promotional poster for a real screen-time app that helps people focus.</p>
+                    <p class="tags">Photoshop · GIT 230</p>
+                </article>
+                <article class="card">
+                    <img src="images/sleep-pattern-poster.jpg" alt="Circular infographic of a 7-day sleep pattern with colored rings, a legend, and a key-finding box">
+                    <h3>7-Day Sleep Pattern</h3>
+                    <p>An infographic built from a week of my own sleep, energy, and phone-use data.</p>
+                    <p class="tags">Illustrator · GIT 135</p>
+                </article>
+                <article class="card">
+                    <img src="images/indie-film-website.jpg" alt="Homepage of the Indie Film Collective website showing a filmmaker silhouette and a blue sidebar">
+                    <h3>Indie Film Collective</h3>
+                    <p>A four-page, mobile-first website for a community of independent filmmakers.</p>
+                    <p class="tags">HTML · CSS · GIT 215</p>
+                </article>
+            </div>
+            <p><a href="projects.html">View all of my projects</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammadrafi Saidzoda · Built with HTML &amp; CSS for GIT 215</p>
+        <p class="ai-statement"><strong> Portions of the written content for this website were generated with the assistance of ChatGPT and were reviewed and edited by the student. All HTML, CSS, and JavaScript were written by the student.</p>
+    </footer>
 </body>
 </html>

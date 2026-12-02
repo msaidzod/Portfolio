@@ -3,28 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css"
-    <title>My projects</title>
+    <meta name="description" content="Web design, graphic design, and photo editing projects by Muhammadrafi Saidzoda.">
+    <link rel="stylesheet" href="styles.css">
+    <title>Projects | Muhammadrafi Saidzoda</title>
 </head>
 <body>
     <header>
-    <h1>My Projects</h1>
-</header>
-  <nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">about</a></li>
-        <li><a href="projects.html">projects</a></li>
-        <li><a href="resume.html">resume</a></li>
-    </ul>
-  </nav>
-  <main>
-    <section>
-        <h2>First Project</h2>
-    </section>
-  </main>
-  <footer>
-     <p>Build by Muhammadrafi Saidzoda</p>
-  </footer>
+        <div class="brand">
+            <h1>My Projects</h1>
+            <p class="tagline">Selected work from my ASU courses</p>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p class="lead">A selection of work from my ASU courses in web design, graphic design, and digital imaging.</p>
+
+        <section>
+            <h2>Web Design</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="images/indie-film-website.jpg" alt="Homepage of the Indie Film Collective website showing a filmmaker silhouette and a blue sidebar">
+                    <h3>Indie Film Collective</h3>
+                    <p>A four-page website for a community of independent filmmakers, with screenings, workshops, and collaboration pages. Built mobile-first with a sidebar layout that changes at 800px.</p>
+                    <p class="tags">HTML · CSS · GIT 215</p>
+                    <p><a href="https://msaidzod.github.io/5-Build/">Visit the Indie Film Collective site</a></p>
+                </article>
+                <article class="card">
+                    <img src="images/space-website.jpg" alt="Explore Space website with a dark blue header and cards showing Earth, Mars, and Saturn">
+                    <h3>Explore Space</h3>
+                    <p>An informational website about our solar system with planet cards for Earth, Mars, and Saturn and a pill-style navigation bar.</p>
+                    <p class="tags">HTML · CSS · GIT 215</p>
+                    <p><a href="https://msaidzod.github.io/saidzoda-4-build/">Visit the Explore Space site</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Graphic Design</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="images/tezblock-poster.jpg" alt="TezBlock poster with the headline More life, less autopilot, a phone showing focus stats, and a woodpecker mascot reading a book in a mountain forest">
+                    <h3>TezBlock App Poster</h3>
+                    <p>A promotional poster for TezBlock, a screen-time app made by my friend. I combined real app screenshots, a phone mockup, the woodpecker mascot, and the brand orange to show how the app helps people focus.</p>
+                    <p class="tags">Photoshop · GIT 230</p>
+                </article>
+                <article class="card">
+                    <img src="images/sleep-pattern-poster.jpg" alt="Circular infographic of a 7-day sleep pattern with colored rings, a legend, and a key-finding box">
+                    <h3>7-Day Sleep Pattern</h3>
+                    <p>An infographic built from a week of my own data. Each ring is one day, and colors show bedtime, wake-up time, sleep length, and energy. Key finding: late nights with my phone meant lower energy the next day.</p>
+                    <p class="tags">Illustrator · GIT 135</p>
+                </article>
+                <article class="card">
+                    <img src="images/observation-book.jpg" alt="Cover of the Observation Book, titled Design principles in everyday life, with photos of campus walkways and shade structures">
+                    <h3>Observation Book</h3>
+                    <p>A multi-page book documenting design principles I found in everyday life around campus, using my own photos and analysis.</p>
+                    <p class="tags">InDesign · GIT 135</p>
+                </article>
+                <article class="card">
+                    <img src="images/character-abstractions.jpg" alt="Abstract version of SpongeBob made from a yellow rectangle, green spots, and black ovals">
+                    <h3>Character Abstraction Series</h3>
+                    <p>I simplified SpongeBob, Patrick, and Plankton into basic shapes, rhythm, and color to explore how much you can remove and still recognize a character.</p>
+                    <p class="tags">Illustrator · GIT 135</p>
+                </article>
+                <article class="card">
+                    <img src="images/focal-point.jpg" alt="Row of black circles growing in size toward a large red circle that acts as the focal point">
+                    <h3>Focal Point Study</h3>
+                    <p>A study in emphasis: shapes grow in size and change color to pull the eye toward one clear focal point.</p>
+                    <p class="tags">Illustrator · GIT 135</p>
+                </article>
+                <article class="card">
+                    <img src="images/gestalt-principles.jpg" alt="Overlapping green square, yellow triangle, blue oval, olive star, and red hexagon grouped into one composition">
+                    <h3>Gestalt Principles Study</h3>
+                    <p>A composition exploring how overlapping, closely grouped shapes are seen as one unified whole instead of separate parts.</p>
+                    <p class="tags">Illustrator · GIT 135</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Photo Editing</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="images/composite-pier.jpg" alt="Surreal composite of a stone archway at the end of a pier floating above clouds at sunset">
+                    <h3>Pier Composite</h3>
+                    <p>A surreal photo composite that combines a pier, clouds, a classical archway, birds, and a sunset sky into one scene.</p>
+                    <p class="tags">Photoshop · GIT 230</p>
+                </article>
+                <article class="card">
+                    <img src="images/rusted-text-effect.jpg" alt="Rusted antique car in a grassy ghost town with the word RUSTED in rust-textured letters">
+                    <h3>"Rusted" Text Effect</h3>
+                    <p>Rust-textured 3D text placed in an abandoned ghost-town scene with an old rusted car.</p>
+                    <p class="tags">Photoshop · GIT 230</p>
+                </article>
+                <article class="card">
+                    <img src="images/sweet-ride-text-effect.jpg" alt="Cream-colored classic muscle car in a parking garage with the words Sweet Ride in red script">
+                    <h3>"Sweet Ride"</h3>
+                    <p>A classic car selected and placed into a parking garage, with custom script lettering.</p>
+                    <p class="tags">Photoshop · GIT 230</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammadrafi Saidzoda · Built with HTML &amp; CSS for GIT 215</p>
+        <p class="ai-statement"><strong>AI Use Statement:</strong>  Portions of the written content for this website were generated with the assistance of ChatGPT and were reviewed and edited by the student. All HTML, CSS, and JavaScript were written by the student.</p>
+    </footer>
 </body>
 </html>
